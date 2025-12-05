@@ -60,10 +60,6 @@ Màn hình chính (`HomeScreen`) hiển thị các nhóm chức năng, tương �
     - Demo pipeline JPEG (luminance channel):
       - Chuyển grayscale, chia khối 8×8.
       - DCT 2D, shift -128.
-      - Lượng tử hoá với ma trận Q50 và hệ số quality (1–100).
-      - Giải lượng tử + IDCT → ảnh tái tạo (lossy).
-    - Hiển thị số hệ số DCT khác 0 trước/sau lượng tử (sparsity).
-
 ---
 
 ## 2. Yêu cầu hệ thống
