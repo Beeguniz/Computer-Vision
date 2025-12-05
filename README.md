@@ -1,6 +1,6 @@
 # Image Processing App (Tkinter)
 
-Ứng dụng xử lý ảnh số phục vụ học phần “Digital Image Processing”.  
+Ứng dụng xử lý ảnh số “Digital Image Processing”.  
 Viết bằng **Python + Tkinter**, tập trung minh hoạ các khái niệm cơ bản: histogram, lọc không gian, miền tần số, PCA, nén ảnh (Huffman/RLC, JPEG), khôi phục ảnh, hình thái học, phân đoạn ảnh.
 
 ---
