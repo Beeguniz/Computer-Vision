@@ -37,8 +37,7 @@ Màn hình chính (`HomeScreen`) hiển thị các nhóm chức năng, tương �
    - Nhận dạng khuôn mặt bằng so sánh khoảng cách trong không gian PCA.
 
 7. **Nén ảnh (Huffman & RLC)** (`image_compression`)
-   - Nén không mất mát (lossless) với Run-Length Coding, Huffman Coding (demo).
-   - Phục vụ minh hoạ khái niệm redundancy, coding.
+   - Nén không mất mát (lossless) với Run-Length Coding, Huffman Coding (demo)
 
 8. **Khôi phục ảnh & Hình thái học** (`restoration_morphology`)
    - Thêm nhiễu:
